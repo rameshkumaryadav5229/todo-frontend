@@ -1,0 +1,33 @@
+#edit:hover{
+  color:green;
+  background-color: azure;
+  
+}
+
+#edit{
+  color:green;
+  height: 35px;
+  width: 80px;
+  background-color:peachpuff;
+  
+}
+#delete:hover{
+  color:red;
+  background-color: salmon;
+}
+
+#delete{
+  color:red;
+  height: 35px;
+  width: 80px;
+  background-color:peachpuff;
+}
+
+#save{
+  color:green;
+  margin-left: 80px;
+  margin-top: 5px;
+}
+body{
+  background-color:peachpuff;
+}
